@@ -2,8 +2,7 @@
 Bilgisayar Mühendisliği Öğrencisi @ MSKÜ | Lisans Bursiyeri (TÜBİTAK 1001) | Backend Developer
 
 Muğla Sıtkı Koçman Üniversitesinde Bilgisayar Mühendisliği 3. sınıf öğrencisiyim (GANO: 3.41/4.00).
-Çoğunlukla PHP ve MySQL'le backend tarafında çalışıyorum. Web uygulamalarını veritabanından
-arayüzüne kadar baştan sona geliştiriyorum.
+Çoğunlukla PHP ve MySQL'le backend tarafında çalışıyorum.
 
 #### Şu an üzerinde çalıştığım
 - **TÜBİTAK 1001 – SLM-AdaptRAG (Lisans Bursiyeri, Kasım 2026 – Günümüz):**
