@@ -14,8 +14,8 @@ arayüzüne kadar baştan sona geliştiriyorum.
 #### Öne çıkan projeler
 | Proje | Açıklama | Teknolojiler |
 | :--- | :--- | :--- |
-| **bksoftware-architecture** | Bir web hizmetleri firmasının müşteri ve hizmet yönetim paneli. 2025–2026'da geliştirildi, hâlâ kullanılıyor. Panelden domain, hosting, SSL ve e-posta hizmetleri yönetiliyor; 6 rollü RBAC, bitiş tarihi takibi, soft delete ve Google OAuth 2.0 ile giriş de var. Repoda veritabanı şeması ve mimari dokümanlar duruyor. | PHP 8.x, MySQL |
-| **codeowl-architecture** | CodeOwl, yazılımcılar için bir topluluk platformu: forum, özel mesajlaşma, DevHub proje paylaşımı ve takip sistemi var. Veritabanı şeması ve mimari dokümanlar bu repoda. | PHP 8.x, MySQL |
+| **bksoftware-architecture** | Bir web hizmetleri firmasının müşteri ve hizmet yönetim paneli. 2025–2026'da geliştirildi, hâlâ kullanılıyor. Panelden domain, hosting, SSL ve e-posta hizmetleri yönetiliyor; 6 rollü RBAC, bitiş tarihi takibi, soft delete ve Google OAuth 2.0 ile giriş de var. Repoda 12 tablolu veritabanı şeması ve mimari dokümanlar duruyor. | PHP 8.x, MySQL |
+| **codeowl-architecture** | CodeOwl, yazılımcılar için bir topluluk platformu: forum, özel mesajlaşma, DevHub proje paylaşımı ve takip sistemi var. 11 tablolu veritabanı şeması ve mimari dokümanlar bu repoda. | PHP 8.x, MySQL |
 | **flight-booking** | Responsive bir uçuş rezervasyon arayüzü. Tek satır JavaScript yok, sadece semantik HTML5 ve CSS. | HTML5, CSS |
 
 #### Kullandığım teknolojiler
