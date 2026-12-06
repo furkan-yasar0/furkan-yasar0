@@ -30,7 +30,3 @@ arayüzüne kadar baştan sona geliştiriyorum.
 - BBT Bilgisayar Bilişim Topluluğu (Sponsorluk Ekibi) · HSD MSKÜ
 
 [LinkedIn](https://www.linkedin.com/in/furkan-yasar0)
-
-
-
-githubı böyle yaptı
