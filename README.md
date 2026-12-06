@@ -1,32 +1,32 @@
 ### Furkan Yaşar
-Computer Engineering Student @ MSKÜ | Undergraduate Researcher (TÜBİTAK 1001) | Backend Developer
+Bilgisayar Mühendisliği Öğrencisi @ MSKÜ | Lisans Bursiyeri (TÜBİTAK 1001) | Backend Developer
 
-3rd-year Computer Engineering student at Muğla Sıtkı Koçman University (GPA: 3.41/4.00).
-Focused on backend development with PHP and MySQL, with hands-on experience building
-full-scale web applications end to end.
+Muğla Sıtkı Koçman Üniversitesinde Bilgisayar Mühendisliği 3. sınıftayım (GANO: 3.41/4.00).
+Ağırlıklı olarak PHP ve MySQL'le backend tarafında çalışıyorum. Web uygulamalarını uçtan uca
+geliştirerek uygulamalı deneyim kazandım.
 
-#### What I'm Working On
-- **TÜBİTAK 1001 – SLM-AdaptRAG (Undergraduate Researcher, Nov 2026 – Present):**
-  Literature review and data annotation for the CRES evaluation dataset — building
-  conflicting document pairs to test how small language models (SLMs) handle
-  contradictory context, in the technical-support domain.
+#### Şu an üzerinde çalıştığım
+- **TÜBİTAK 1001 – SLM-AdaptRAG (Lisans Bursiyeri, Kasım 2026 – Günümüz):**
+  CRES değerlendirme veri seti için kaynak tarıyor, veri etiketliyorum. Teknik destek alanında,
+  küçük dil modellerinin (SLM) çelişen bağlamı nasıl ele aldığını test edecek çelişkili belge
+  çiftleri derliyorum.
 
-#### Featured Projects
-| Project | Description | Stack |
+#### Öne çıkan projeler
+| Proje | Açıklama | Teknolojiler |
 | :--- | :--- | :--- |
-| **bksoftware-architecture** | Client & service management panel built for a web services company (2025–2026, in active use). DB schema + architecture docs: domain/hosting/SSL/e-mail management, 6-role RBAC, expiry tracking, soft deletes, Google OAuth 2.0. | PHP 8.x, MySQL |
-| **codeowl-architecture** | DB schema (11 relational tables) and architecture docs for CodeOwl — a developer community platform with a forum, DM, DevHub project sharing and a follow system. | PHP 8.x, MySQL |
-| **flight-booking** | Responsive flight reservation UI — semantic HTML5 and CSS only, no JavaScript. | HTML5, CSS |
+| **bksoftware-architecture** | Bir web hizmetleri firmasının müşteri ve hizmet yönetim paneli; 2025–2026'da geliştirildi, hâlâ aktif kullanımda. Repoda veritabanı şeması ve mimari dokümanlar var. Panel domain, hosting, SSL ve e-posta yönetimini, 6 rollü RBAC'yi, bitiş tarihi takibini, soft delete'i ve Google OAuth 2.0 desteğini kapsıyor. | PHP 8.x, MySQL |
+| **codeowl-architecture** | Yazılımcılar için bir topluluk platformu olan CodeOwl'un veritabanı şeması (11 ilişkisel tablo) ve mimari dokümanları. Platformda forum, özel mesajlaşma, DevHub proje paylaşımı ve takip sistemi var. | PHP 8.x, MySQL |
+| **flight-booking** | Responsive bir uçuş rezervasyon arayüzü. JavaScript yok; yalnızca semantik HTML5 ve CSS. | HTML5, CSS |
 
-#### Tech Stack
-- **Backend & Databases:** PHP 8.x, SQL, MySQL, MariaDB
-- **Languages:** Python, Java, JavaScript, HTML5, CSS
-- **Tools & Concepts:** Git, Google OAuth 2.0, RBAC, Soft Delete, Prepared Statements
+#### Kullandığım teknolojiler
+- **Backend ve veritabanı:** PHP 8.x, SQL, MySQL, MariaDB
+- **Diller:** Python, Java, JavaScript, HTML5, CSS
+- **Araçlar ve kavramlar:** Git, Google OAuth 2.0, RBAC, Soft Delete
 
-#### Certifications & Communities
+#### Sertifikalar ve topluluklar
 - PHP 8 ile Web Uygulama Geliştirme — BTK Akademi (2024)
 - Uygulamalarla SQL Öğreniyorum — BTK Akademi (2024)
 - Claude & n8n ile YZ Asistanı Geliştirme — Techcareer.net (2026)
-- BBT Bilgisayar Bilişim Topluluğu (Sponsorship Team) · HSD MSKÜ
+- BBT Bilgisayar Bilişim Topluluğu (Sponsorluk Ekibi) · HSD MSKÜ
 
 [LinkedIn](https://www.linkedin.com/in/furkan-yasar0)
