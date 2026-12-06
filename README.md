@@ -7,7 +7,7 @@ arayüzüne kadar baştan sona geliştiriyorum.
 
 #### Şu an üzerinde çalıştığım
 - **TÜBİTAK 1001 – SLM-AdaptRAG (Lisans Bursiyeri, Kasım 2026 – Günümüz):**
-  CRES değerlendirme veri seti için kaynak tarıyor ve veri etiketliyorum. Teknik destek alanından
+  CRES değerlendirme veri seti için kaynak tarıyor ve veri etiketliyorum. Teknik destek alanında
   çelişkili belge çiftleri topluyorum. Amaç, küçük dil modellerinin (SLM) çelişen bağlamla nasıl
   başa çıktığını test etmek.
 
